@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "name": "Deutsch",
+    "flag": "🇩🇪"
+  },
+  "nav": {
+    "title": "90-Min-Schlafzyklus"
+  },
+  "hero": {
+    "eyebrow": "Basierend auf der 90-Minuten-Schlafzyklus-Regel",
+    "title": "Im Rhythmus schlafen, richtig aufwachen",
+    "subtitle": "Schlaf ist keine gerade Linie – es ist ein wiederholtes Abtauchen in die Tiefe und Auftauchen an die Oberfläche, etwa alle 90 Minuten. Wähle eine Uhrzeit, den Rest berechnen wir."
+  },
+  "modes": {
+    "wake": "Ich möchte aufwachen um",
+    "sleep": "Ich gehe schlafen um"
+  },
+  "input": {
+    "now": "Jetzt",
+    "calculate": "Berechnen",
+    "helper_wake": "Wähle die Uhrzeit, zu der du wach sein musst – wir zählen in 90-Minuten-Zyklen zurück.",
+    "helper_sleep": "Wähle deine Schlafenszeit – wir finden die angenehmsten Aufwachzeiten.",
+    "presets_label": "Oder wähle eine gängige Uhrzeit",
+    "format_24": "24h",
+    "format_12": "12h",
+    "format_label": "Uhrzeitformat",
+    "copy_result": "Ergebnis kopieren",
+    "copied": "Kopiert!"
+  },
+  "share": {
+    "heading_wake": "Schlafenszeiten, um aufzuwachen um",
+    "heading_sleep": "Aufwachzeiten für Schlafenszeit um",
+    "link_label": "Berechne deine eigene Zeit:"
+  },
+  "results": {
+    "sleep_heading": "Geh ins Bett um",
+    "wake_heading": "Stelle den Wecker auf",
+    "cycles": "Zyklen",
+    "cycles_one": "Zyklus",
+    "duration": "Schlaf",
+    "fall_asleep_note": "(inkl. 14 Min. zum Einschlafen)",
+    "ideal_badge": "Beste Wahl",
+    "quality_short": "Etwas kurz",
+    "quality_good": "In Ordnung",
+    "quality_ideal": "Ideal",
+    "quality_long": "Lang, fühlt sich erholsamer an"
+  },
+  "theory": {
+    "title": "Warum 90 Minuten?",
+    "intro": "Jede Nacht wiederholt sich der Schlaf in Zyklen von etwa 90 Minuten und durchläuft dabei 4 Phasen, bevor er von vorne beginnt.",
+    "stage1_title": "Einschlafen",
+    "stage1_desc": "Schläfrig und leicht zu wecken – der Körper beginnt gerade erst loszulassen.",
+    "stage2_title": "Leichter Schlaf",
+    "stage2_desc": "Herzfrequenz und Atmung beginnen sich zu verlangsamen.",
+    "stage3_title": "Tiefschlaf",
+    "stage3_desc": "Der Körper ist fast bewegungslos – hier ist die körperliche Erholung am stärksten.",
+    "stage4_title": "REM-Schlaf",
+    "stage4_desc": "Das Gehirn wird wieder aktiv, um Erinnerungen zu verarbeiten, die Augen bewegen sich schnell.",
+    "why_title": "Warum der Aufwachzeitpunkt wichtig ist",
+    "why_desc": "Klingelt der Wecker mitten im Tiefschlaf, wird das Gehirn abrupt geweckt – das führt zu stundenlanger Benommenheit, der sogenannten Schlafträgheit. Wachst du am Ende eines Zyklus in einer leichteren Phase auf, bist du deutlich wacher."
+  },
+  "footer": {
+    "note": "Dieses Tool dient nur zur Orientierung und ersetzt keine medizinische Beratung."
+  },
+  "theme": {
+    "toggle": "Hell-/Dunkelmodus umschalten",
+    "light": "Hell",
+    "dark": "Dunkel"
+  }
+}

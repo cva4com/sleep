@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "name": "Español",
+    "flag": "🇪🇸"
+  },
+  "nav": {
+    "title": "Ciclo de sueño de 90 min"
+  },
+  "hero": {
+    "eyebrow": "Basado en la regla del ciclo de sueño de 90 minutos",
+    "title": "Duerme al ritmo correcto, despierta en el momento justo",
+    "subtitle": "El sueño no es una línea recta: es una serie de inmersiones profundas y regresos a la superficie, cada 90 minutos aproximadamente. Elige una hora y nosotros calculamos el resto."
+  },
+  "modes": {
+    "wake": "Quiero despertarme a las",
+    "sleep": "Voy a acostarme a las"
+  },
+  "input": {
+    "now": "Ahora",
+    "calculate": "Calcular",
+    "helper_wake": "Elige la hora en que necesitas estar despierto; contaremos hacia atrás en ciclos de 90 minutos.",
+    "helper_sleep": "Elige tu hora de acostarte; encontraremos los mejores momentos para despertar.",
+    "presets_label": "O elige una hora común",
+    "format_24": "24h",
+    "format_12": "12h",
+    "format_label": "Formato de hora",
+    "copy_result": "Copiar resultado",
+    "copied": "¡Copiado!"
+  },
+  "share": {
+    "heading_wake": "Horas para acostarse y despertar a las",
+    "heading_sleep": "Horas para despertar si te acuestas a las",
+    "link_label": "Calcula el tuyo:"
+  },
+  "results": {
+    "sleep_heading": "Acuéstate a las",
+    "wake_heading": "Pon tu alarma a las",
+    "cycles": "ciclos",
+    "cycles_one": "ciclo",
+    "duration": "de sueño",
+    "fall_asleep_note": "(incluye 14 min para conciliar el sueño)",
+    "ideal_badge": "Mejor opción",
+    "quality_short": "Un poco corto",
+    "quality_good": "Aceptable",
+    "quality_ideal": "Ideal",
+    "quality_long": "Largo, se siente más descansado"
+  },
+  "theory": {
+    "title": "¿Por qué 90 minutos?",
+    "intro": "Cada noche, el sueño se repite en ciclos de unos 90 minutos, pasando por 4 etapas antes de comenzar de nuevo.",
+    "stage1_title": "Conciliando el sueño",
+    "stage1_desc": "Somnoliento y fácil de despertar: el cuerpo apenas empieza a relajarse.",
+    "stage2_title": "Sueño ligero",
+    "stage2_desc": "El ritmo cardíaco y la respiración empiezan a disminuir.",
+    "stage3_title": "Sueño profundo",
+    "stage3_desc": "El cuerpo está casi inmóvil: es cuando la recuperación física alcanza su punto máximo.",
+    "stage4_title": "Sueño REM",
+    "stage4_desc": "El cerebro vuelve a activarse para procesar recuerdos y los ojos se mueven rápidamente.",
+    "why_title": "Por qué importa el momento de despertar",
+    "why_desc": "Si la alarma suena en plena fase de sueño profundo, el cerebro se despierta bruscamente y queda una sensación de aturdimiento prolongado, conocida como inercia del sueño. Despertar al final de un ciclo, en una fase más ligera, te deja mucho más alerta."
+  },
+  "footer": {
+    "note": "Esta herramienta es solo de referencia y no sustituye el consejo médico."
+  },
+  "theme": {
+    "toggle": "Cambiar tema claro / oscuro",
+    "light": "Claro",
+    "dark": "Oscuro"
+  }
+}

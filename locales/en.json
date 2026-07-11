@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "name": "English",
+    "flag": "🇬🇧"
+  },
+  "nav": {
+    "title": "90-Min Sleep Cycle"
+  },
+  "hero": {
+    "eyebrow": "Based on the 90-minute sleep cycle rule",
+    "title": "Sleep in rhythm, wake up right",
+    "subtitle": "Sleep isn't a straight line — it's a series of dives to the depths and returns to the surface, roughly every 90 minutes. Pick a time, and we'll work out the rest."
+  },
+  "modes": {
+    "wake": "I want to wake up at",
+    "sleep": "I'm going to bed at"
+  },
+  "input": {
+    "now": "Now",
+    "calculate": "Calculate",
+    "helper_wake": "Choose when you need to be alert — we'll count back in 90-minute cycles.",
+    "helper_sleep": "Choose your bedtime — we'll find the gentlest moments to wake up.",
+    "presets_label": "Or pick a common time",
+    "format_24": "24h",
+    "format_12": "12h",
+    "format_label": "Time format",
+    "copy_result": "Copy result",
+    "copied": "Copied!"
+  },
+  "share": {
+    "heading_wake": "Bedtime options for waking up at",
+    "heading_sleep": "Wake-up options for going to bed at",
+    "link_label": "Calculate your own:"
+  },
+  "results": {
+    "sleep_heading": "Go to bed at",
+    "wake_heading": "Set your alarm for",
+    "cycles": "cycles",
+    "cycles_one": "cycle",
+    "duration": "of sleep",
+    "fall_asleep_note": "(includes 14 min to fall asleep)",
+    "ideal_badge": "Best pick",
+    "quality_short": "A bit short",
+    "quality_good": "Decent",
+    "quality_ideal": "Ideal",
+    "quality_long": "Long, feels extra rested"
+  },
+  "theory": {
+    "title": "Why 90 minutes?",
+    "intro": "Each night, sleep repeats in loops of about 90 minutes, moving through 4 stages before starting over.",
+    "stage1_title": "Drifting off",
+    "stage1_desc": "Drowsy and easily woken — the body is just starting to let go.",
+    "stage2_title": "Light sleep",
+    "stage2_desc": "Heart rate and breathing begin to slow down.",
+    "stage3_title": "Deep sleep",
+    "stage3_desc": "The body is nearly still — this is when physical recovery peaks.",
+    "stage4_title": "REM sleep",
+    "stage4_desc": "The brain becomes active again to process memories, eyes moving rapidly.",
+    "why_title": "Why timing your wake-up matters",
+    "why_desc": "If your alarm goes off in the middle of deep sleep, your brain gets jolted awake, leaving you groggy for hours — known as sleep inertia. Waking at the end of a cycle, during a lighter stage, leaves you far more alert."
+  },
+  "footer": {
+    "note": "This tool is for reference only and doesn't replace medical advice."
+  },
+  "theme": {
+    "toggle": "Switch light / dark theme",
+    "light": "Light",
+    "dark": "Dark"
+  }
+}

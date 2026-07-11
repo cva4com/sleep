@@ -1,0 +1,13 @@
+{
+  "default": "en",
+  "languages": [
+    { "code": "en", "file": "locales/en.json" },
+    { "code": "fr", "file": "locales/fr.json" },
+    { "code": "es", "file": "locales/es.json" },
+    { "code": "de", "file": "locales/de.json" },
+    { "code": "vi", "file": "locales/vi.json" },
+    { "code": "ja", "file": "locales/ja.json" },
+    { "code": "ko", "file": "locales/ko.json" },
+    { "code": "zh", "file": "locales/zh.json" }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "name": "中文",
+    "flag": "🇨🇳"
+  },
+  "nav": {
+    "title": "90分钟睡眠周期"
+  },
+  "hero": {
+    "eyebrow": "基于90分钟睡眠周期理论",
+    "title": "顺应节律入睡，准点清醒醒来",
+    "subtitle": "睡眠不是一条直线，而是每约90分钟一次的潜入深处与浮回水面。选择一个时间，其余交给我们计算。"
+  },
+  "modes": {
+    "wake": "我想在这个时间醒来",
+    "sleep": "我将在这个时间睡觉"
+  },
+  "input": {
+    "now": "现在",
+    "calculate": "开始计算",
+    "helper_wake": "选择您需要保持清醒的时间，我们将按90分钟周期倒推。",
+    "helper_sleep": "选择您的就寝时间，我们将找出最舒适的起床时刻。",
+    "presets_label": "或快速选择",
+    "format_24": "24小时制",
+    "format_12": "12小时制",
+    "format_label": "时间格式",
+    "copy_result": "复制结果",
+    "copied": "已复制！"
+  },
+  "share": {
+    "heading_wake": "为在此时间醒来推荐的就寝时间",
+    "heading_sleep": "为此就寝时间推荐的起床时间",
+    "link_label": "计算你自己的时间："
+  },
+  "results": {
+    "sleep_heading": "建议就寝时间",
+    "wake_heading": "建议闹钟时间",
+    "cycles": "个周期",
+    "cycles_one": "个周期",
+    "duration": "睡眠时长",
+    "fall_asleep_note": "（已加入14分钟入睡时间）",
+    "ideal_badge": "最佳选择",
+    "quality_short": "稍短",
+    "quality_good": "尚可",
+    "quality_ideal": "完美",
+    "quality_long": "较长，更加精神"
+  },
+  "theory": {
+    "title": "为什么是90分钟？",
+    "intro": "每晚的睡眠会以约90分钟为一个周期反复循环，依次经历4个阶段。",
+    "stage1_title": "入睡期",
+    "stage1_desc": "昏昏欲睡，极易惊醒——身体刚开始放松。",
+    "stage2_title": "浅睡期",
+    "stage2_desc": "心率与呼吸开始减慢。",
+    "stage3_title": "深睡期",
+    "stage3_desc": "身体几乎静止不动，这是身体修复最活跃的阶段。",
+    "stage4_title": "快速眼动期（REM）",
+    "stage4_desc": "大脑重新活跃以处理记忆，眼球快速转动。",
+    "why_title": "为什么醒来的时机很重要",
+    "why_desc": "如果闹钟在深睡期响起，大脑会被突然唤醒，导致长时间的昏沉感，这被称为睡眠惯性。而在周期末尾、处于较浅睡眠阶段醒来，会让您清醒得多。"
+  },
+  "footer": {
+    "note": "本工具仅供参考，不能替代医学建议。"
+  },
+  "theme": {
+    "toggle": "切换浅色／深色主题",
+    "light": "浅色",
+    "dark": "深色"
+  }
+}

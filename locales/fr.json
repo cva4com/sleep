@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "name": "Français",
+    "flag": "🇫🇷"
+  },
+  "nav": {
+    "title": "Cycle de sommeil de 90 min"
+  },
+  "hero": {
+    "eyebrow": "Basé sur la règle du cycle de sommeil de 90 minutes",
+    "title": "Dormez en rythme, réveillez-vous au bon moment",
+    "subtitle": "Le sommeil n'est pas une ligne droite : c'est une série de plongées en profondeur et de retours à la surface, environ toutes les 90 minutes. Choisissez une heure, on s'occupe du reste."
+  },
+  "modes": {
+    "wake": "Je veux me réveiller à",
+    "sleep": "Je vais me coucher à"
+  },
+  "input": {
+    "now": "Maintenant",
+    "calculate": "Calculer",
+    "helper_wake": "Choisissez l'heure à laquelle vous devez être réveillé, nous décompterons par cycles de 90 minutes.",
+    "helper_sleep": "Choisissez votre heure de coucher, nous trouverons les meilleurs moments pour vous réveiller.",
+    "presets_label": "Ou choisissez une heure courante",
+    "format_24": "24h",
+    "format_12": "12h",
+    "format_label": "Format de l'heure",
+    "copy_result": "Copier le résultat",
+    "copied": "Copié !"
+  },
+  "share": {
+    "heading_wake": "Heures de coucher pour se réveiller à",
+    "heading_sleep": "Heures de réveil pour un coucher à",
+    "link_label": "Calculez le vôtre :"
+  },
+  "results": {
+    "sleep_heading": "Couchez-vous à",
+    "wake_heading": "Réglez votre réveil à",
+    "cycles": "cycles",
+    "cycles_one": "cycle",
+    "duration": "de sommeil",
+    "fall_asleep_note": "(inclut 14 min pour s'endormir)",
+    "ideal_badge": "Meilleur choix",
+    "quality_short": "Un peu court",
+    "quality_good": "Correct",
+    "quality_ideal": "Idéal",
+    "quality_long": "Long, plus reposant"
+  },
+  "theory": {
+    "title": "Pourquoi 90 minutes ?",
+    "intro": "Chaque nuit, le sommeil se répète en cycles d'environ 90 minutes, traversant 4 stades avant de recommencer.",
+    "stage1_title": "Endormissement",
+    "stage1_desc": "Somnolent et facilement réveillé — le corps commence tout juste à se relâcher.",
+    "stage2_title": "Sommeil léger",
+    "stage2_desc": "Le rythme cardiaque et la respiration commencent à ralentir.",
+    "stage3_title": "Sommeil profond",
+    "stage3_desc": "Le corps est presque immobile : c'est le pic de la récupération physique.",
+    "stage4_title": "Sommeil paradoxal (REM)",
+    "stage4_desc": "Le cerveau redevient actif pour traiter les souvenirs, les yeux bougent rapidement.",
+    "why_title": "Pourquoi le moment du réveil compte",
+    "why_desc": "Si votre alarme sonne en plein sommeil profond, votre cerveau est brutalement réveillé, ce qui provoque une lourdeur persistante appelée inertie du sommeil. Se réveiller à la fin d'un cycle, en phase légère, vous rend bien plus alerte."
+  },
+  "footer": {
+    "note": "Cet outil est fourni à titre indicatif et ne remplace pas un avis médical."
+  },
+  "theme": {
+    "toggle": "Basculer thème clair / sombre",
+    "light": "Clair",
+    "dark": "Sombre"
+  }
+}

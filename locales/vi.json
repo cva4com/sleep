@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "name": "Tiếng Việt",
+    "flag": "🇻🇳"
+  },
+  "nav": {
+    "title": "Chu Kỳ Ngủ 90′"
+  },
+  "hero": {
+    "eyebrow": "Dựa trên quy tắc chu kỳ ngủ 90 phút",
+    "title": "Ngủ đúng nhịp, dậy đúng lúc",
+    "subtitle": "Giấc ngủ không phải một đường thẳng — đó là những lần lặn xuống đáy và trồi lên mặt nước, mỗi vòng khoảng 90 phút. Chọn giờ bạn muốn, chúng tôi tính phần còn lại."
+  },
+  "modes": {
+    "wake": "Tôi muốn thức dậy lúc",
+    "sleep": "Tôi sẽ lên giường lúc"
+  },
+  "input": {
+    "now": "Bây giờ",
+    "calculate": "Tính giờ ngủ",
+    "helper_wake": "Chọn giờ bạn cần tỉnh táo, chúng tôi đếm ngược các chu kỳ 90 phút.",
+    "helper_sleep": "Chọn giờ bạn lên giường, chúng tôi tính các thời điểm dậy dễ chịu nhất.",
+    "presets_label": "Hoặc chọn nhanh",
+    "format_24": "24h",
+    "format_12": "12h",
+    "format_label": "Định dạng giờ",
+    "copy_result": "Sao chép kết quả",
+    "copied": "Đã sao chép!"
+  },
+  "share": {
+    "heading_wake": "Các giờ đi ngủ để thức dậy lúc",
+    "heading_sleep": "Các giờ thức dậy nếu lên giường lúc",
+    "link_label": "Tự tính cho bạn:"
+  },
+  "results": {
+    "sleep_heading": "Nên lên giường lúc",
+    "wake_heading": "Nên đặt báo thức lúc",
+    "cycles": "chu kỳ",
+    "cycles_one": "chu kỳ",
+    "duration": "giấc ngủ",
+    "fall_asleep_note": "(đã cộng 14 phút để ru ngủ)",
+    "ideal_badge": "Lý tưởng nhất",
+    "quality_short": "Hơi ngắn",
+    "quality_good": "Ổn",
+    "quality_ideal": "Hoàn hảo",
+    "quality_long": "Dài, dễ tỉnh táo hơn"
+  },
+  "theory": {
+    "title": "Vì sao là 90 phút?",
+    "intro": "Mỗi đêm, giấc ngủ lặp lại thành từng vòng khoảng 90 phút, đi qua 4 giai đoạn trước khi bắt đầu lại từ đầu.",
+    "stage1_title": "Ru ngủ",
+    "stage1_desc": "Lơ mơ, chập chờn, rất dễ tỉnh — cơ thể mới bắt đầu buông lỏng.",
+    "stage2_title": "Ngủ nông",
+    "stage2_desc": "Nhịp tim và nhịp thở bắt đầu chậm lại.",
+    "stage3_title": "Ngủ sâu",
+    "stage3_desc": "Cơ thể gần như bất động, đây là lúc phục hồi thể chất diễn ra mạnh nhất.",
+    "stage4_title": "Ngủ mơ (REM)",
+    "stage4_desc": "Não bộ hoạt động mạnh trở lại để xử lý ký ức, mắt đảo nhanh.",
+    "why_title": "Vì sao thức dậy đúng lúc lại quan trọng?",
+    "why_desc": "Nếu chuông báo thức reo giữa lúc bạn đang ngủ sâu, não bộ bị đánh thức đột ngột, gây ra cảm giác uể oải kéo dài — gọi là quán tính giấc ngủ. Thức dậy vào cuối một chu kỳ, khi cơ thể đang ở pha nhẹ, sẽ giúp bạn tỉnh táo hơn nhiều."
+  },
+  "footer": {
+    "note": "Công cụ mang tính tham khảo, không thay thế tư vấn y tế."
+  },
+  "theme": {
+    "toggle": "Chuyển giao diện sáng / tối",
+    "light": "Sáng",
+    "dark": "Tối"
+  }
+}
