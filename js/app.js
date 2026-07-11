@@ -8,6 +8,7 @@
 const FALL_ASLEEP_MIN = 15;
 const CYCLE_MIN = 90;
 const CYCLE_OPTIONS = [6, 5, 4]; // shown best-context-first, 5 is the sweet spot
+const DISPLAY_ORDER = [6, 5, 4]; // left-to-right order in the results grid: short, ideal, long
 const IDEAL_CYCLES = 5;
 
 let currentMode = "wake"; // "wake" = user gives wake time, we output bedtimes
@@ -43,8 +44,8 @@ function formatTime(hm) {
 }
 
 /* ---------- common quick-pick times ---------- */
-const WAKE_PRESETS = ["05:00", "05:15", "05:30", "05:45", "06:00", "06:15", "06:30", "06:45", "07:00", "07:15", "07:30", "07:45", "08:00", "08:15", "08:30", "08:45", "09:00" ];
-const SLEEP_PRESETS = ["21:00", "21:15", "21:30", "21:45", "22:00", "22:15", "22:30", "22:45", "23:00", "23:15", "23:30", "23:45", "00:00", "01:00"];
+const WAKE_PRESETS = ["04:00", "04:15", "04:30", "04:45", "05:00", "05:15", "05:30", "05:45", "06:00", "06:15", "06:30", "06:45", "07:00", "07:15", "07:30", "07:45", "08:00", "08:15", "08:30", "08:45", "09:00", "09:15", "09:30", "09:45", "10:00" ];
+const SLEEP_PRESETS = ["20:00", "20:15","20:30", "20:45","21:00", "21:15", "21:30", "21:45", "22:00", "22:15", "22:30", "22:45", "23:00", "23:15", "23:30", "23:45", "00:00", "00:15", "00:30", "00:45", "01:00"];
 
 /* ---------- wave path builder ----------
    Builds a smooth alternating peak/trough SVG path (a sine-like "dive" line)
@@ -165,16 +166,17 @@ function renderResults(baseMinutes, mode) {
   const container = document.getElementById("results");
   container.innerHTML = "";
 
-  const rows = CYCLE_OPTIONS.map((c) => {
+  const rowsByCycle = {};
+  CYCLE_OPTIONS.forEach((c) => {
     const target =
       mode === "wake"
         ? baseMinutes - FALL_ASLEEP_MIN - c * CYCLE_MIN // computing bedtime
         : baseMinutes + FALL_ASLEEP_MIN + c * CYCLE_MIN; // computing wake time
-    return { cycles: c, time: fmtHM(target) };
+    rowsByCycle[c] = { cycles: c, time: fmtHM(target) };
   });
 
-  rows
-    .sort((a, b) => a.cycles - b.cycles)
+  DISPLAY_ORDER
+    .map((c) => rowsByCycle[c])
     .forEach((row) => {
       const isIdeal = row.cycles === IDEAL_CYCLES;
       const q = qualityFor(row.cycles);
