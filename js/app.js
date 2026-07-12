@@ -70,42 +70,14 @@ function pointsToPath(pts) {
   return d;
 }
 
-function renderAmbientWave() {
-  const width = 680, height = 180;
-  const peakY = 46, troughY = 140;
-  const numDips = 5;
-  const pts = buildWavePoints(numDips, width, peakY, troughY);
-  const path = pointsToPath(pts);
-
-  const troughDots = pts
-    .filter((_, i) => i % 2 === 1)
-    .map((p) => `<circle class="bubble" cx="${p.x}" cy="${p.y}" r="4" fill="var(--tide)" opacity="0.85" style="animation-delay:${p.x / 300}s"></circle>`)
-    .join("");
-
-  const peakDots = pts
-    .filter((_, i) => i % 2 === 0 && i !== 0 && i !== pts.length - 1)
-    .map((p) => `<circle cx="${p.x}" cy="${p.y}" r="3" fill="var(--text-low)"></circle>`)
-    .join("");
-
-  const finalPt = pts[pts.length - 1];
-
-  const svg = `
-  <svg viewBox="0 0 ${width} ${height + 30}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="sleep cycle wave">
-    <line x1="0" y1="${peakY}" x2="${width}" y2="${peakY}" stroke="#ffffff14" stroke-dasharray="2 6"/>
-    <path class="dive-path" d="${path} L ${width},${height + 20} L 0,${height + 20} Z" fill="url(#waveFillAmb)" stroke="none"/>
-    <path class="dive-path" d="${path}" fill="none" stroke="var(--tide)" stroke-width="2.5" stroke-linecap="round"/>
-    ${troughDots}
-    ${peakDots}
-    <circle cx="${finalPt.x}" cy="${finalPt.y}" r="5.5" fill="var(--moon)"/>
-    <defs>
-      <linearGradient id="waveFillAmb" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#33d6c0" stop-opacity="0.16"/>
-        <stop offset="100%" stop-color="#33d6c0" stop-opacity="0"/>
-      </linearGradient>
-    </defs>
-  </svg>`;
-  document.getElementById("heroWaveStage").innerHTML = svg;
-}
+/* Hero illustration: the same tidal wave shape as before, but now annotated
+   with icon badges for the three sleep phases (light / deep / REM) so it
+   reads as an actual explainer, not just a decorative squiggle.
+   Labels are pulled from the theory.* i18n keys already used further down
+   the page, so they stay in sync with the selected language. */
+/* function renderAmbientWave() {
+  document.getElementById("heroWaveStage").innerHTML = `<img src="images/90-minute-sleep-cycle-1.png" alt="90-minute sleep cycle chart">`;
+} */
 
 /* Journey wave: shows the *actual* computed clock times along the dive,
    for the ideal-cycle option, so the visual reflects the real answer. */
@@ -377,10 +349,20 @@ function runCalculation() {
   document.getElementById("resultsActions").style.display = "flex";
 }
 
+function adjustTime(minutesDelta) {
+  const input = document.getElementById("timeInput");
+  if (!input.value) return;
+  const currentMins = parseHM(input.value);
+  const newMins = (currentMins + minutesDelta + 1440) % 1440;
+  input.value = fmtHM(newMins);
+  syncChipSelection();
+  runCalculation();
+}
+
 /* ---------- wire up ---------- */
 document.addEventListener("DOMContentLoaded", () => {
   initTheme();
-  renderAmbientWave();
+  // renderAmbientWave();
 
   // Restore mode / time / format from a shared link (URL params) or, failing
   // that, from what the person entered last time (localStorage).
@@ -408,6 +390,9 @@ document.addEventListener("DOMContentLoaded", () => {
     btn.addEventListener("click", () => setFormat(btn.getAttribute("data-format")));
   });
 
+  document.getElementById("decTimeBtn").addEventListener("click", () => adjustTime(-1));
+  document.getElementById("incTimeBtn").addEventListener("click", () => adjustTime(1));
+
   document.getElementById("nowBtn").addEventListener("click", () => {
     document.getElementById("timeInput").value = nowHM();
     syncChipSelection();
@@ -424,6 +409,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   I18N.init().then(() => {
     applyModeLabels();
+    // renderAmbientWave();
     // A remembered time/mode or a shared link means there's already an
     // answer to show — surface it immediately instead of waiting for a click.
     runCalculation();
@@ -431,6 +417,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.addEventListener("i18n:changed", () => {
     applyModeLabels();
+    // renderAmbientWave();
     // re-render results in the new language if they're already showing
     if (document.getElementById("results").children.length) {
       runCalculation();

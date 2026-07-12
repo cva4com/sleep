@@ -42,12 +42,12 @@
     <p data-i18n="hero.subtitle">Sleep isn't a straight line — it's a series of dives to the depths and returns to the surface, roughly every 90 minutes. Pick a time, and we'll work out the rest.</p>
 
     <div class="wave-stage" id="heroWaveStage">
-      <!-- filled by app.js: ambient decorative dive wave -->
+      <img src="images/90-minute-sleep-cycle-1.png" alt="90-minute sleep cycle chart">
     </div>
-    <div class="wave-caption">
+    <!-- <div class="wave-caption">
       <span><b>90</b> min / cycle</span>
       <span id="heroWaveNote">4 · 5 · 6 cycles ≈ 6h – 9h</span>
-    </div>
+    </div> -->
   </section>
 
   <section class="calc">
@@ -65,7 +65,11 @@
             <button type="button" data-format="12" data-i18n="input.format_12">12h</button>
           </div>
         </div>
-        <input type="time" id="timeInput" value="06:00">
+        <div class="time-input-container">
+          <button type="button" class="time-adj-btn" id="decTimeBtn" aria-label="Decrease time by 1 minute">-1</button>
+          <input type="time" id="timeInput" value="06:00">
+          <button type="button" class="time-adj-btn" id="incTimeBtn" aria-label="Increase time by 1 minute">+1</button>
+        </div>
       </div>
       <button class="btn btn-ghost" id="nowBtn" data-i18n="input.now">Now</button>
       <button class="btn btn-primary" id="calcBtn" data-i18n="input.calculate">Calculate</button>
@@ -111,6 +115,10 @@
         <h3 data-i18n="theory.stage4_title">REM sleep</h3>
         <p data-i18n="theory.stage4_desc">The brain becomes active again to process memories, eyes moving rapidly.</p>
       </div>
+    </div>
+
+    <div class="wave-stage" style="margin-top: 0; margin-bottom: 30px;">
+      <img src="images/90-minute-sleep-cycle-2.png" alt="90-minute sleep cycle stages breakdown">
     </div>
 
     <div class="why-box">
